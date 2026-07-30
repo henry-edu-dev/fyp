@@ -1,0 +1,16 @@
+# requirements.txt
+
+# --- Core ---
+numpy>=1.26,<2.0
+pandas>=2.2
+scikit-learn>=1.4
+matplotlib>=3.8
+seaborn>=0.13
+
+# --- Model backbone / LLM loading ---
+transformers>=4.46          # needs >=4.45 for Llama-3.2 support
+sentencepiece>=0.2.0        # LLaMA tokenizer fallback — harmless if you only ever use GPT2/BERT
+protobuf>=4.25
+
+# --- Optional: only if you use notebooks/run.ipynb ---
+# jupyter>=1.0

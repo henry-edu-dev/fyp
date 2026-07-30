@@ -1,0 +1,41 @@
+# .gitignore
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# --- Virtual environment ---
+.venv/
+venv/
+env/
+
+# --- Project-generated / large / regenerable ---
+weights/            # downloaded LLM backbones (GPT2, BERT, LLaMA) — re-downloaded via cache_dir
+checkpoints/         # model checkpoints, configs.pkl, loss_records.csv per run
+results/             # result_long_term_forecast.txt, metrics_*.csv, pred_*.npy
+*.pt
+*.pth
+*.bin
+*.npy
+*.npz
+
+# --- Notebooks ---
+.ipynb_checkpoints/
+
+# --- Colab / environment secrets ---
+.env
+*.token
+
+# --- OS / editor cruft ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# --- Logs ---
+*.log
