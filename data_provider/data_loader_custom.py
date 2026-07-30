@@ -130,7 +130,8 @@ class Dataset_Custom(Dataset):
             df_stamp['hour'] = df_stamp['date'].dt.hour
             data_stamp = df_stamp.drop(columns=['date']).values
         else:  # timeenc == 1
-            data_stamp = time_features(df_stamp['date'].values, freq=self.freq)
+            data_stamp = time_features(pd.DatetimeIndex(
+                df_stamp['date']), freq=self.freq)
             data_stamp = data_stamp.transpose(1, 0)
 
         if self.features == 'S':

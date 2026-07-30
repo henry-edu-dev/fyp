@@ -69,7 +69,7 @@ class ElectricityConfig:
     # Verify against your actual tokyo.csv before trusting these numbers
     # (see snippet below); they assume the CSV starts exactly at 2018-01-01
     # and runs through 2023-12-31 with no gaps.
-    num_train: int = 35064       # 2018-2021 (365+365+366+365 days) x 24h
+    num_train: int = 17544       # 2020-2021 (366+365 days) x 24h
     num_test: int = 8760         # 2023 (365 days) x 24h
     # num_vali is computed automatically as len(df) - num_train - num_test
 
